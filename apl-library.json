@@ -1,0 +1,20 @@
+{
+  "name": "sybil_extras",
+  "package": "sybil-extras",
+  "version": "1.0.0",
+  "title": "مكتبة sybil_extras — مكتبة sybil_extras للغة APL للغة APL",
+  "description": "مكتبة sybil_extras للغة APL. كلمات عربية للغة APL تلف حزمة sybil_extras.",
+  "entry": "sybil_extras_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sybil-extras"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sybil_extras"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sybil_extras"
+}
